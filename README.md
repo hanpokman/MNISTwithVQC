@@ -1,3 +1,4 @@
+
 # VQC MNIST Binary Classifier
 
 
@@ -20,8 +21,9 @@ After the training pipeline is complete, the model will be saved with name _vqc_
 ```
 python3 testOutTrainedModel.py
 ```
-This outputs a GUI that shows the uploaded image and the predicted value
+This outputs a GUI that shows the uploaded image and the predicted value:
 
+<img width="646" height="326" alt="Screenshot 2026-05-25 at 9 19 22 PM" src="https://github.com/user-attachments/assets/4c7b8ca6-1cd8-417b-8f70-df955af18b65" />
 
 ### Package Structure
 
